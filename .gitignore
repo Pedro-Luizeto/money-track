@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/transactions.json
+data/budgets.json
+data/.matplotlib/
